@@ -5,7 +5,7 @@ Welcome to **netrunner-template**, a structured, modular pipeline designed to he
 Whether you're working on exploratory data analysis, preparing data for modeling, or automating data pipelines, this template provides a **clean and configurable foundation**.
 
 
-## 🚀 Quickstart Guide
+## Quickstart Guide
 
 ### 1. Clone the project and install dependencies
 
@@ -33,22 +33,22 @@ You’ll see logs about loading, inspecting, cleaning, and auditing the dataset.
 
 ---
 
-## 📘 What This Project Does
+## What This Project Does
 
-* ✅ **Load data** from CSV (local or remote)
-* 🔍 **Inspect** structure, memory usage, and missingness
-* 🧽 **Clean**:
+*  **Load data** from CSV (local or remote)
+*  **Inspect** structure, memory usage, and missingness
+*  **Clean**:
 
   * Handle missing values
   * Remove duplicates
   * Convert types (numeric/dates)
   * Detect (and optionally remove) outliers
-* 📊 **Audit** and log all steps
-* ⚙️ Fully **configurable** via Python dataclasses
+*  **Audit** and log all steps
+*  Fully **configurable** via Python dataclasses
 
 ---
 
-## 🧩 Project Structure
+##  Project Structure
 
 ```
 netrunner-template/
@@ -69,9 +69,9 @@ netrunner-template/
 
 ---
 
-## 🛠 Features and Configuration
+##  Features and Configuration
 
-### 🔹 Cleaning Configuration
+###  Cleaning Configuration
 
 All cleaning behavior is controlled via the `CleanConfig` dataclass:
 
@@ -94,7 +94,7 @@ You can use this config to enable/disable logs, switch cleaning strategies, and 
 
 ---
 
-## 📈 Example Use Case
+##  Example Use Case
 
 Here’s a minimal version of `house_price_example.py` to show how to use the pipeline:
 
@@ -122,23 +122,24 @@ print("Outliers removed:", audit['outliers_detected'])
 
 ---
 
-## 🔧 Extending the Pipeline
+##  Extending the Pipeline
 
 Want to customize it?
 
-* ✏️ Add new preprocessing steps to `data_cleaning.py`
-* 📦 Add ML model training in a new `pipeline/modeling.py` file
-* 🔄 Chain multiple CSVs together in `data_loader.py`
-* 📊 Add visualization tools (e.g., `matplotlib`, `seaborn`)
+*  Add new preprocessing steps to `data_cleaning.py`
+*  Add ML model training in a new `pipeline/modeling.py` file
+*  Chain multiple CSVs together in `data_loader.py`
+*  Add visualization tools (e.g., `matplotlib`, `seaborn`)
 
 You can structure additional stages into the `pipeline/` directory to keep things modular.
 
 ---
 
-## 🧪 Testing & Debugging
+##  Testing & Debugging
 
 * Enable `verbose=True` in `CleanConfig` to get detailed logs
 * Logs will show dataset shape, column types, memory usage, and cleaning actions
 * Use `inspect_dataframe(df)` to view structure at any point in your scripts
 
 ---
+
